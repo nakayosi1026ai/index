@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="2026年最新版クレジットカード比較サイト。年会費・還元率・特典を徹底比較。AI診断でおすすめカードがすぐわかる。">
+<meta name="keywords" content="クレジットカード,おすすめ,比較,ランキング,2026,ポイント還元,年会費無料">
+<title>クレカ比較ナビ2026 | おすすめクレジットカード完全比較ガイド</title>
+<style>
+/* ===== RESET & BASE ===== */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans','Meiryo',sans-serif;background:#f5f7fa;color:#1a3a5c;line-height:1.6;font-size:16px}
+a{text-decoration:none;color:inherit}
+button{font-family:inherit;cursor:pointer}
+img{max-width:100%}
+
+/* ===== VARIABLES ===== */
+:root{
+  --navy:#1a3a5c;
+  --navy-dark:#0f2540;
+  --navy-light:#2a5a8c;
+  --gold:#f5a623;
+  --gold-dark:#d4880a;
+  --gold-light:#ffd580;
+  --white:#ffffff;
+  --bg:#f5f7fa;
+  --bg2:#eef2f7;
+  --text:#1a3a5c;
+  --text-muted:#5a7a9a;
+  --text-light:#8aaac0;
+  --border:#d0dde8;
+  --radius:8px;
+  --radius-lg:12px;
+  --shadow:0 2px 12px rgba(26,58,92,0.08);
+  --shadow-md:0 4px 20px rgba(26,58,92,0.12);
+}
+
+/* ===== LAYOUT ===== */
+.container{max-width:860px;margin:0 auto;padding:0 1.5rem}
+.section{padding:2rem 0}
+
+/* ===== HEADER ===== */
+.site-header{background:var(--navy);position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,0.2)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-icon{width:32px;height:32px;background:var(--gold);border-radius:7px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.logo-name{color:var(--white);font-size:17px;font-weight:700;letter-spacing:0.03em}
+.logo-year{background:var(--gold);color:var(--navy);font-size:10px;font-weight:700;padding:2px 6px;border-radius:4px;margin-left:4px;vertical-align:middle}
+.header-nav{display:flex;gap:0}
+.header-nav a{color:#a8c4e0;font-size:13px;padding:0 14px;height:56px;display:flex;align-items:center;transition:color 0.15s,background 0.15s}
+.header-nav a:hover{color:var(--white);background:rgba(255,255,255,0.05)}
+
+/* ===== HERO ===== */
+.hero{background:var(--navy);padding:3rem 0 0;overflow:hidden}
+.hero-inner{display:grid;grid-template-columns:1fr 130px;gap:1.5rem;align-items:end;max-width:700px;margin:0 auto;padding:0 1.5rem}
+.hero-badge-row{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.hero-badge{display:inline-block;background:var(--gold);color:var(--navy);font-size:11px;font-weight:700;padding:3px 11px;border-radius:4px}
+.hero-badge.outline{background:transparent;color:var(--gold);border:1.5px solid var(--gold)}
+.hero h1{color:var(--white);font-size:26px;font-weight:700;line-height:1.45;margin-bottom:8px}
+.hero h1 .accent{color:var(--gold)}
+.hero-sub{color:#a8c4e0;font-size:14px;margin-bottom:20px;line-height:1.7}
+.hero-cta-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:2rem}
+.btn-primary{background:var(--gold);color:var(--navy);border:none;padding:12px 22px;border-radius:var(--radius);font-size:14px;font-weight:700;transition:background 0.15s,transform 0.1s}
+.btn-primary:hover{background:var(--gold-dark);transform:translateY(-1px)}
+.btn-primary:active{transform:translateY(0)}
+.btn-outline{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,0.5);padding:12px 22px;border-radius:var(--radius);font-size:14px;font-weight:700;transition:border-color 0.15s,background 0.15s}
+.btn-outline:hover{border-color:var(--white);background:rgba(255,255,255,0.05)}
+.hero-illust{padding-bottom:0;text-align:center;align-self:flex-end}
+
+/* ===== AUTHORITY STRIP ===== */
+.auth-strip{background:#f0f6ff;border-top:3px solid var(--gold);border-bottom:1px solid #c8ddf0;padding:14px 0}
+.auth-inner{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;max-width:700px;margin:0 auto;padding:0 1.5rem}
+.auth-item{display:flex;align-items:center;gap:8px}
+.auth-icon{width:30px;height:30px;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.auth-text{font-size:12px;color:var(--navy);font-weight:700;line-height:1.3}
+.auth-text span{font-size:10px;font-weight:400;color:var(--text-muted);display:block}
+
+/* ===== CAMPAIGN ===== */
+.campaign-wrap{padding:1.2rem 0 0}
+.campaign{background:#fff8e6;border:2px solid var(--gold);border-radius:var(--radius-lg);padding:14px 16px}
+.campaign-header{display:flex;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.campaign-tag{background:var(--gold);color:var(--navy);font-size:11px;font-weight:700;padding:3px 10px;border-radius:4px}
+.campaign-ttl{font-size:13px;font-weight:700;color:var(--navy)}
+.campaign-date{font-size:11px;color:#a07020;margin-left:auto}
+.campaign-list{display:flex;flex-direction:column;gap:6px}
+.campaign-item{display:flex;align-items:flex-start;gap:8px;font-size:13px;color:var(--navy);line-height:1.5}
+.c-dot{width:7px;height:7px;border-radius:50%;background:var(--gold);flex-shrink:0;margin-top:5px}
+.c-amount{font-weight:700;color:#c0510a}
+
+/* ===== AI DIAGNOSIS ===== */
+.ai-wrap{padding:1.2rem 0}
+.ai-box{background:var(--navy);border-radius:var(--radius-lg);padding:1.4rem;box-shadow:var(--shadow-md)}
+.ai-header{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.ai-tag{background:var(--gold);color:var(--navy);font-size:11px;font-weight:700;padding:3px 10px;border-radius:4px}
+.ai-ttl{color:var(--white);font-size:15px;font-weight:700}
+.ai-steps{display:flex;gap:8px;margin-bottom:14px}
+.ai-step{flex:1;background:rgba(255,255,255,0.07);border-radius:var(--radius);padding:10px;text-align:center}
+.ai-step-num{color:var(--gold);font-size:10px;font-weight:700;margin-bottom:3px}
+.ai-step-label{color:var(--white);font-size:12px}
+.ai-q{display:none}
+.ai-q.active{display:block}
+.ai-q-label{color:#a8c4e0;font-size:11px;margin-bottom:6px}
+.ai-q-text{color:var(--white);font-size:14px;font-weight:700;margin-bottom:10px}
+.ai-options{display:flex;gap:8px;flex-wrap:wrap}
+.ai-opt{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);color:var(--white);font-size:13px;padding:8px 16px;border-radius:24px;cursor:pointer;transition:all 0.15s}
+.ai-opt:hover{background:rgba(245,166,35,0.2);border-color:var(--gold)}
+.ai-opt.selected{background:var(--gold);color:var(--navy);border-color:var(--gold);font-weight:700}
+.ai-result{background:rgba(255,255,255,0.05);border:1px solid rgba(245,166,35,0.4);border-radius:var(--radius);padding:14px;display:none;margin-top:12px}
+.ai-result.show{display:block}
+.ai-result-label{color:var(--gold);font-size:11px;font-weight:700;margin-bottom:5px}
+.ai-result-card{color:var(--white);font-size:16px;font-weight:700;margin-bottom:5px}
+.ai-result-reason{color:#a8c4e0;font-size:12px;line-height:1.7}
+.ai-result-btn{margin-top:10px;background:var(--gold);color:var(--navy);border:none;padding:10px 16px;border-radius:var(--radius);font-size:13px;font-weight:700;width:100%;transition:background 0.15s}
+.ai-result-btn:hover{background:var(--gold-dark)}
+
+/* ===== FILTER ===== */
+.filter-bar{background:var(--white);border-bottom:1px solid var(--border);padding:12px 0;position:sticky;top:56px;z-index:90;box-shadow:0 2px 6px rgba(26,58,92,0.05)}
+.filter-inner{display:flex;gap:8px;flex-wrap:wrap}
+.fbtn{padding:6px 14px;border-radius:24px;border:1px solid var(--border);font-size:12px;font-weight:500;cursor:pointer;background:var(--white);color:var(--text-muted);transition:all 0.15s}
+.fbtn:hover{border-color:var(--navy);color:var(--navy)}
+.fbtn.active{background:var(--navy);color:var(--white);border-color:var(--navy)}
+
+/* ===== SECTION HEADER ===== */
+.sec-head{display:flex;align-items:baseline;gap:8px;margin-bottom:4px}
+.sec-title{font-size:17px;font-weight:700;color:var(--navy)}
+.sec-badge{background:var(--navy);color:var(--white);font-size:10px;padding:2px 8px;border-radius:4px}
+.sec-sub{font-size:13px;color:var(--text-muted);margin-bottom:1.2rem}
+
+/* ===== CARD GRID ===== */
+.cards-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:1rem}
+.card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-lg);padding:14px;display:flex;flex-direction:column;gap:10px;transition:box-shadow 0.15s,transform 0.15s;box-shadow:var(--shadow)}
+.card:hover{box-shadow:var(--shadow-md);transform:translateY(-2px)}
+.card.featured{border:2px solid var(--gold)}
+.card-top{display:flex;gap:10px;align-items:flex-start}
+.card-info{flex:1;min-width:0}
+.cbadge{display:inline-block;font-size:10px;padding:2px 8px;border-radius:4px;margin-bottom:4px;font-weight:700}
+.cb-yellow{background:#fff3c4;color:#8a5c00}
+.cb-green{background:#e0f5e9;color:#1a6632}
+.cb-purple{background:#ede8fb;color:#4a3498}
+.cb-red{background:#fde8e8;color:#8a1a1a}
+.card-name{font-size:14px;font-weight:700;color:var(--navy);line-height:1.3;margin-bottom:2px}
+.card-issuer{font-size:11px;color:var(--text-light)}
+.card-rates{display:flex;gap:8px;padding:10px 0;border-top:1px solid var(--bg2);border-bottom:1px solid var(--bg2)}
+.rate-block{flex:1;text-align:center}
+.rate-num{font-size:16px;font-weight:700}
+.rate-lbl{font-size:10px;color:var(--text-muted);margin-top:2px}
+.feats{display:flex;flex-direction:column;gap:4px}
+.feat{font-size:12px;color:var(--text-muted);display:flex;align-items:flex-start;gap:5px;line-height:1.4}
+.fdot{width:5px;height:5px;border-radius:50%;flex-shrink:0;margin-top:5px}
+.apply-btn{width:100%;padding:10px;border-radius:var(--radius);border:none;color:var(--white);font-size:13px;font-weight:700;margin-top:auto;transition:opacity 0.15s,transform 0.1s}
+.apply-btn:hover{opacity:0.88;transform:translateY(-1px)}
+.apply-btn:active{transform:translateY(0)}
+
+/* ===== TABLE ===== */
+.table-section{padding:0 0 2rem}
+.table-wrap{overflow-x:auto;border-radius:var(--radius-lg);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;font-size:13px;table-layout:fixed;background:var(--white)}
+thead tr{background:var(--navy)}
+th{padding:11px 10px;text-align:left;font-weight:700;font-size:12px;color:var(--white)}
+td{padding:11px 10px;border-bottom:1px solid var(--bg2);color:var(--text);vertical-align:middle}
+tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#f0f6ff}
+.ok{color:#1a6632;font-weight:700}
+.no{color:#8a1a1a}
+.rnk{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;color:var(--white);font-size:11px;font-weight:700;margin-right:4px}
+
+/* ===== FOOTER ===== */
+.site-footer{background:var(--navy-dark);padding:2rem 0;margin-top:2rem}
+.footer-logo{color:var(--white);font-size:16px;font-weight:700;margin-bottom:8px}
+.footer-disc{color:#7a9ab8;font-size:12px;line-height:1.8;margin-bottom:12px}
+.footer-links{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+.footer-links a{color:var(--gold);font-size:12px}
+.footer-links a:hover{text-decoration:underline}
+.footer-copy{color:#4a6a8a;font-size:11px;margin-top:14px}
+.text-center{text-align:center}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:600px){
+  .hero-inner{grid-template-columns:1fr;gap:0}
+  .hero-illust{display:none}
+  .hero h1{font-size:22px}
+  .cards-grid{grid-template-columns:1fr}
+  .header-nav a{font-size:11px;padding:0 8px}
+  .auth-inner{gap:10px}
+  .ai-steps{gap:4px}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <div class="logo">
+        <div class="logo-icon">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <rect x="1" y="4" width="16" height="11" rx="2" fill="#fff"/>
+            <rect x="1" y="7" width="16" height="3" fill="#f5a623"/>
+            <rect x="3" y="11" width="5" height="1.5" rx="0.5" fill="#1a3a5c"/>
+          </svg>
+        </div>
+        <span class="logo-name">クレカ比較ナビ<span class="logo-year">2026</span></span>
+      </div>
+      <nav class="header-nav">
+        <a href="#cards-sec">カード一覧</a>
+        <a href="#cards-sec">ランキング</a>
+        <a href="#ai-diag">AI診断</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge-row">
+        <span class="hero-badge">2026年4月 最新版</span>
+        <span class="hero-badge outline">毎月更新</span>
+        <span class="hero-badge outline">編集部厳選</span>
+      </div>
+      <h1>おすすめ<br><span class="accent">クレジットカード</span><br>完全比較ガイド</h1>
+      <p class="hero-sub">クレジットカードの選び方と<br>お得な使い方を徹底解説</p>
+      <div class="hero-cta-row">
+        <button class="btn-primary" onclick="document.getElementById('ai-diag').scrollIntoView({behavior:'smooth'})">AI診断で最適なカードを探す</button>
+        <button class="btn-outline" onclick="document.getElementById('cards-sec').scrollIntoView({behavior:'smooth'})">ランキングを見る</button>
+      </div>
+    </div>
+    <div class="hero-illust">
+      <svg width="110" height="130" viewBox="0 0 110 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="12" y="20" width="78" height="50" rx="7" fill="#2a5a8c" opacity="0.65"/>
+        <rect x="4" y="10" width="78" height="50" rx="7" fill="#f5a623"/>
+        <rect x="4" y="23" width="78" height="13" fill="#d4880a"/>
+        <rect x="13" y="34" width="17" height="13" rx="2.5" fill="#ffe08a"/>
+        <rect x="15" y="36" width="13" height="5" rx="1" fill="#c07000" opacity="0.45"/>
+        <rect x="13" y="51" width="9" height="3.5" rx="1" fill="#fff" opacity="0.55"/>
+        <rect x="26" y="51" width="9" height="3.5" rx="1" fill="#fff" opacity="0.55"/>
+        <rect x="39" y="51" width="9" height="3.5" rx="1" fill="#fff" opacity="0.55"/>
+        <rect x="52" y="51" width="9" height="3.5" rx="1" fill="#fff" opacity="0.55"/>
+        <text x="59" y="36" font-size="9" fill="#fff" font-family="sans-serif" font-weight="700" opacity="0.9">VISA</text>
+        <circle cx="78" cy="90" r="18" fill="#f5a623"/>
+        <circle cx="78" cy="90" r="13" fill="#d4880a" opacity="0.35"/>
+        <text x="71" y="96" font-size="15" fill="#fff" font-family="sans-serif" font-weight="700">¥</text>
+        <circle cx="42" cy="100" r="13" fill="#f5a623" opacity="0.8"/>
+        <circle cx="42" cy="100" r="9" fill="#d4880a" opacity="0.3"/>
+        <text x="36" y="105" font-size="12" fill="#fff" font-family="sans-serif" font-weight="700">¥</text>
+        <circle cx="60" cy="116" r="10" fill="#f5a623" opacity="0.65"/>
+        <circle cx="60" cy="116" r="7" fill="#d4880a" opacity="0.25"/>
+        <text x="55" y="121" font-size="9" fill="#fff" font-family="sans-serif" font-weight="700">¥</text>
+        <path d="M92 76 L98 64 L104 76" stroke="#f5a623" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="98" y1="64" x2="98" y2="88" stroke="#f5a623" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ===== AUTHORITY STRIP ===== -->
+<div class="auth-strip">
+  <div class="auth-inner">
+    <div class="auth-item">
+      <div class="auth-icon">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1L8.5 5H13L9.5 7.5L11 11.5L7 9L3 11.5L4.5 7.5L1 5H5.5L7 1Z" fill="#f5a623"/></svg>
+      </div>
+      <div class="auth-text">編集部が独自調査<span>中立な立場で情報を精査</span></div>
+    </div>
+    <div class="auth-item">
+      <div class="auth-icon">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><rect x="2" y="3" width="10" height="8" rx="1.5" fill="none" stroke="#f5a623" stroke-width="1.2"/><path d="M5 7L6.5 8.5L9 6" stroke="#f5a623" stroke-width="1.2" stroke-linecap="round"/></svg>
+      </div>
+      <div class="auth-text">23枚を徹底比較<span>独自スコアリングで評価</span></div>
+    </div>
+    <div class="auth-item">
+      <div class="auth-icon">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="5" stroke="#f5a623" stroke-width="1.2"/><path d="M7 4V7.5L9 9" stroke="#f5a623" stroke-width="1.2" stroke-linecap="round"/></svg>
+      </div>
+      <div class="auth-text">毎月情報更新<span>最終更新：2026年4月</span></div>
+    </div>
+    <div class="auth-item">
+      <div class="auth-icon">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="5" r="3" stroke="#f5a623" stroke-width="1.2"/><path d="M2 12c0-2.2 2.2-4 5-4s5 1.8 5 4" stroke="#f5a623" stroke-width="1.2" stroke-linecap="round"/></svg>
+      </div>
+      <div class="auth-text">3,000人のアンケート<span>実利用者の声を反映</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== MAIN CONTENT ===== -->
+<main>
+  <div class="container">
+
+    <!-- CAMPAIGN -->
+    <div class="campaign-wrap">
+      <div class="campaign">
+        <div class="campaign-header">
+          <span class="campaign-tag">2026年4月 キャンペーン情報</span>
+          <span class="campaign-ttl">今月のお得な入会特典</span>
+          <span class="campaign-date">毎月1日更新</span>
+        </div>
+        <div class="campaign-list">
+          <div class="campaign-item">
+            <span class="c-dot"></span>
+            <span>三井住友カード(NL) — 新規入会＆スマホ決済で<span class="c-amount">最大10,000円相当</span>プレゼント（4/30まで）</span>
+          </div>
+          <div class="campaign-item">
+            <span class="c-dot"></span>
+            <span>JCBカードW — 新規入会＆条件達成で<span class="c-amount">最大27,600円相当</span>プレゼント（5/26まで）</span>
+          </div>
+          <div class="campaign-item">
+            <span class="c-dot"></span>
+            <span>楽天カード — 新規入会＆条件達成で<span class="c-amount">5,000ポイント</span>プレゼント（期間限定）</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- AI DIAGNOSIS -->
+    <div id="ai-diag" class="ai-wrap">
+      <div class="ai-box">
+        <div class="ai-header">
+          <span class="ai-tag">AI診断</span>
+          <span class="ai-ttl">あなたに最適なカードを3問で診断</span>
+        </div>
+        <div class="ai-steps">
+          <div class="ai-step"><div class="ai-step-num">STEP 1</div><div class="ai-step-label">使い方</div></div>
+          <div class="ai-step"><div class="ai-step-num">STEP 2</div><div class="ai-step-label">重視点</div></div>
+          <div class="ai-step"><div class="ai-step-num">STEP 3</div><div class="ai-step-label">年会費</div></div>
+        </div>
+        <div id="q1" class="ai-q active">
+          <div class="ai-q-label">Q1 / 3</div>
+          <div class="ai-q-text">普段のメイン利用シーンは？</div>
+          <div class="ai-options">
+            <button class="ai-opt" onclick="selectQ1(this,'conv')">コンビニ・飲食</button>
+            <button class="ai-opt" onclick="selectQ1(this,'ec')">ネット通販</button>
+            <button class="ai-opt" onclick="selectQ1(this,'travel')">旅行・出張</button>
+            <button class="ai-opt" onclick="selectQ1(this,'all')">幅広く使いたい</button>
+          </div>
+        </div>
+        <div id="q2" class="ai-q">
+          <div class="ai-q-label">Q2 / 3</div>
+          <div class="ai-q-text">一番重視することは？</div>
+          <div class="ai-options">
+            <button class="ai-opt" onclick="selectQ2(this,'point')">ポイント還元率</button>
+            <button class="ai-opt" onclick="selectQ2(this,'fee')">年会費の安さ</button>
+            <button class="ai-opt" onclick="selectQ2(this,'benefit')">旅行・保険特典</button>
+            <button class="ai-opt" onclick="selectQ2(this,'speed')">即日発行の速さ</button>
+          </div>
+        </div>
+        <div id="q3" class="ai-q">
+          <div class="ai-q-label">Q3 / 3</div>
+          <div class="ai-q-text">年会費の許容範囲は？</div>
+          <div class="ai-options">
+            <button class="ai-opt" onclick="showResult(this,'free')">絶対無料がいい</button>
+            <button class="ai-opt" onclick="showResult(this,'low')">月1,000円程度ならOK</button>
+            <button class="ai-opt" onclick="showResult(this,'any')">特典次第で気にしない</button>
+          </div>
+        </div>
+        <div id="ai-result" class="ai-result">
+          <div class="ai-result-label">&#10003; AI診断結果</div>
+          <div id="result-card" class="ai-result-card"></div>
+          <div id="result-reason" class="ai-result-reason"></div>
+          <button class="ai-result-btn" id="result-link">このカードの詳細を見る &#8594;</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- FILTER -->
+    <div class="filter-bar" style="background:var(--white);padding:12px 0;margin:0 -1.5rem;padding-left:1.5rem;padding-right:1.5rem">
+      <div class="filter-inner">
+        <button class="fbtn active" onclick="setFilter(this)">すべて</button>
+        <button class="fbtn" onclick="setFilter(this)">ポイント重視</button>
+        <button class="fbtn" onclick="setFilter(this)">年会費無料</button>
+        <button class="fbtn" onclick="setFilter(this)">旅行・マイル</button>
+        <button class="fbtn" onclick="setFilter(this)">プレミアム</button>
+        <button class="fbtn" onclick="setFilter(this)">初めての1枚</button>
+      </div>
+    </div>
+
+    <!-- RECOMMENDED CARDS -->
+    <section id="cards-sec" class="section">
+      <div class="sec-head">
+        <span class="sec-title">編集部おすすめカード</span>
+        <span class="sec-badge">2026年4月版</span>
+      </div>
+      <p class="sec-sub">クレカ比較ナビ編集部が独自調査で厳選した4枚</p>
+
+      <div class="cards-grid">
+
+        <!-- Card 1 -->
+        <div class="card featured">
+          <div class="card-top">
+            <svg width="72" height="46" viewBox="0 0 72 46" fill="none">
+              <rect width="72" height="46" rx="5" fill="#185FA5"/>
+              <rect y="27" width="72" height="19" fill="#0C447C"/>
+              <rect y="27" width="72" height="4" fill="#378ADD"/>
+              <rect x="5" y="17" width="14" height="10" rx="2" fill="#FAC775" opacity="0.9"/>
+              <rect x="7" y="19" width="10" height="3" rx="1" fill="#BA7517" opacity="0.6"/>
+              <text x="5" y="12" font-size="6" fill="#E6F1FB" font-family="sans-serif" font-weight="700">SMBC</text>
+              <text x="5" y="40" font-size="4" fill="#85B7EB" font-family="sans-serif">**** **** **** 1234</text>
+              <circle cx="59" cy="19" r="6" fill="#E24B4A" opacity="0.85"/>
+              <circle cx="65" cy="19" r="6" fill="#EF9F27" opacity="0.75"/>
+            </svg>
+            <div class="card-info">
+              <span class="cbadge cb-yellow">No.1 pick</span>
+              <div class="card-name">三井住友カード（NL）</div>
+              <div class="card-issuer">SMBC / Visa・Mastercard</div>
+            </div>
+          </div>
+          <div class="card-rates">
+            <div class="rate-block"><div class="rate-num" style="color:#f5a623">最大5%</div><div class="rate-lbl">対象店舗還元率</div></div>
+            <div class="rate-block"><div class="rate-num" style="color:#1a3a5c">永年無料</div><div class="rate-lbl">年会費</div></div>
+          </div>
+          <div class="feats">
+            <div class="feat"><span class="fdot" style="background:#f5a623"></span>タッチ決済で最大5%ポイント還元</div>
+            <div class="feat"><span class="fdot" style="background:#f5a623"></span>即時発行・ナンバーレス対応</div>
+            <div class="feat"><span class="fdot" style="background:#f5a623"></span>海外旅行傷害保険付き</div>
+          </div>
+          <button class="apply-btn" style="background:#f5a623;color:#1a3a5c">詳細・申し込みへ &#8594;</button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+          <div class="card-top">
+            <svg width="72" height="46" viewBox="0 0 72 46" fill="none">
+              <rect width="72" height="46" rx="5" fill="#BF0000"/>
+              <rect y="29" width="72" height="17" fill="#8a0000"/>
+              <rect y="29" width="72" height="3.5" fill="#ff6666"/>
+              <rect x="5" y="17" width="14" height="10" rx="2" fill="#FAC775" opacity="0.9"/>
+              <text x="5" y="12" font-size="6" fill="#ffe0e0" font-family="sans-serif" font-weight="700">Rakuten</text>
+              <text x="5" y="40" font-size="4" fill="#ffaaaa" font-family="sans-serif">**** **** **** 5678</text>
+            </svg>
+            <div class="card-info">
+              <span class="cbadge cb-green">高還元・無料</span>
+              <div class="card-name">楽天カード</div>
+              <div class="card-issuer">楽天グループ / Visa・JCB 他</div>
+            </div>
+          </div>
+          <div class="card-rates">
+            <div class="rate-block"><div class="rate-num" style="color:#BF0000">通常1%</div><div class="rate-lbl">基本還元率</div></div>
+            <div class="rate-block"><div class="rate-num" style="color:#1a3a5c">永年無料</div><div class="rate-lbl">年会費</div></div>
+          </div>
+          <div class="feats">
+            <div class="feat"><span class="fdot" style="background:#BF0000"></span>楽天市場で最大3%以上還元</div>
+            <div class="feat"><span class="fdot" style="background:#BF0000"></span>楽天経済圏との相性抜群</div>
+            <div class="feat"><span class="fdot" style="background:#BF0000"></span>新規入会ポイントプレゼント</div>
+          </div>
+          <button class="apply-btn" style="background:#BF0000">詳細・申し込みへ &#8594;</button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+          <div class="card-top">
+            <svg width="72" height="46" viewBox="0 0 72 46" fill="none">
+              <rect width="72" height="46" rx="5" fill="#2d6a1f"/>
+              <rect y="29" width="72" height="17" fill="#1a4a10"/>
+              <rect y="29" width="72" height="3.5" fill="#7ec86a"/>
+              <rect x="5" y="17" width="14" height="10" rx="2" fill="#c0dd97" opacity="0.9"/>
+              <text x="5" y="12" font-size="6" fill="#d0f0c0" font-family="sans-serif" font-weight="700">AMEX</text>
+              <text x="5" y="40" font-size="4" fill="#90c080" font-family="sans-serif">**** ****** *1234</text>
+              <text x="52" y="24" font-size="13" fill="#c0dd97" opacity="0.45" font-family="sans-serif">✦</text>
+            </svg>
+            <div class="card-info">
+              <span class="cbadge cb-purple">プレミアム</span>
+              <div class="card-name">アメックス・グリーン</div>
+              <div class="card-issuer">American Express</div>
+            </div>
+          </div>
+          <div class="card-rates">
+            <div class="rate-block"><div class="rate-num" style="color:#2d6a1f">1pt/1,000円</div><div class="rate-lbl">ポイント付与</div></div>
+            <div class="rate-block"><div class="rate-num" style="color:#1a3a5c">月1,100円</div><div class="rate-lbl">年会費（税込）</div></div>
+          </div>
+          <div class="feats">
+            <div class="feat"><span class="fdot" style="background:#2d6a1f"></span>空港ラウンジ・旅行傷害保険</div>
+            <div class="feat"><span class="fdot" style="background:#2d6a1f"></span>グローバルホットライン24時間</div>
+            <div class="feat"><span class="fdot" style="background:#2d6a1f"></span>トラベル・グルメ特典充実</div>
+          </div>
+          <button class="apply-btn" style="background:#2d6a1f">詳細・申し込みへ &#8594;</button>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card">
+          <div class="card-top">
+            <svg width="72" height="46" viewBox="0 0 72 46" fill="none">
+              <rect width="72" height="46" rx="5" fill="#004a97"/>
+              <rect y="29" width="72" height="17" fill="#003070"/>
+              <rect y="29" width="72" height="3.5" fill="#5090e0"/>
+              <rect x="5" y="17" width="14" height="10" rx="2" fill="#FAC775" opacity="0.9"/>
+              <text x="5" y="12" font-size="6" fill="#d0e8ff" font-family="sans-serif" font-weight="700">JCB</text>
+              <text x="23" y="12" font-size="4.5" fill="#90b8f0" font-family="sans-serif">CARD W</text>
+              <text x="5" y="40" font-size="4" fill="#80a8e0" font-family="sans-serif">**** **** **** 9012</text>
+              <rect x="52" y="15" width="13" height="10" rx="2" fill="#5090e0" opacity="0.3"/>
+              <text x="54" y="23" font-size="8" fill="#d0e8ff" font-family="sans-serif" font-weight="700">W</text>
+            </svg>
+            <div class="card-info">
+              <span class="cbadge cb-red">39歳以下限定</span>
+              <div class="card-name">JCBカードW</div>
+              <div class="card-issuer">JCB / 18〜39歳限定申し込み</div>
+            </div>
+          </div>
+          <div class="card-rates">
+            <div class="rate-block"><div class="rate-num" style="color:#004a97">最大10.5%</div><div class="rate-lbl">優待店での還元率</div></div>
+            <div class="rate-block"><div class="rate-num" style="color:#1a3a5c">永年無料</div><div class="rate-lbl">年会費</div></div>
+          </div>
+          <div class="feats">
+            <div class="feat"><span class="fdot" style="background:#004a97"></span>通常還元率1%（一般JCBの2倍）</div>
+            <div class="feat"><span class="fdot" style="background:#004a97"></span>スタバ・Amazonで高還元</div>
+            <div class="feat"><span class="fdot" style="background:#004a97"></span>海外旅行傷害保険付き</div>
+          </div>
+          <button class="apply-btn" style="background:#004a97">詳細・申し込みへ &#8594;</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- COMPARISON TABLE -->
+    <section class="table-section">
+      <div class="sec-head">
+        <span class="sec-title">スペック比較表</span>
+      </div>
+      <p class="sec-sub">主要カードの還元率・年会費・特典を一覧で確認</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:22%">カード名</th>
+              <th style="width:13%">還元率</th>
+              <th style="width:13%">年会費</th>
+              <th style="width:10%">旅行保険</th>
+              <th style="width:10%">ラウンジ</th>
+              <th style="width:10%">ETC</th>
+              <th style="width:22%">おすすめ対象</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="rnk" style="background:#f5a623;color:#1a3a5c">1</span>三井住友(NL)</td>
+              <td>0.5〜5%</td><td>無料</td>
+              <td class="ok">あり</td><td class="no">なし</td><td class="ok">あり</td>
+              <td>日常使い全般</td>
+            </tr>
+            <tr>
+              <td><span class="rnk" style="background:#BF0000">2</span>楽天カード</td>
+              <td>1〜3%+</td><td>無料</td>
+              <td class="ok">あり</td><td class="no">なし</td><td class="ok">あり</td>
+              <td>楽天ユーザー</td>
+            </tr>
+            <tr>
+              <td><span class="rnk" style="background:#2d6a1f">3</span>アメックス G</td>
+              <td>0.3〜1%</td><td>月1,100円</td>
+              <td class="ok">あり</td><td class="ok">あり</td><td class="ok">あり</td>
+              <td>旅行・出張多い方</td>
+            </tr>
+            <tr>
+              <td><span class="rnk" style="background:#004a97">4</span>JCBカードW</td>
+              <td>1〜10.5%</td><td>無料</td>
+              <td class="ok">あり</td><td class="no">なし</td><td class="ok">あり</td>
+              <td>39歳以下</td>
+            </tr>
+            <tr>
+              <td><span class="rnk" style="background:#888">5</span>イオンカード</td>
+              <td>0.5〜1%</td><td>無料</td>
+              <td class="no">なし</td><td class="no">なし</td><td class="ok">無料</td>
+              <td>イオン利用者</td>
+            </tr>
+            <tr>
+              <td><span class="rnk" style="background:#888">6</span>PayPayカード</td>
+              <td>1〜5%</td><td>無料</td>
+              <td class="no">なし</td><td class="no">なし</td><td class="ok">あり</td>
+              <td>PayPayユーザー</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="container text-center">
+    <div class="footer-logo">クレカ比較ナビ2026</div>
+    <p class="footer-disc">
+      当サイトはアフィリエイト広告を含みます。当サイトを経由してサービスの申し込みがあった場合、提携企業から報酬を受け取ることがありますが、掲載順位や評価に影響を与えるものではありません。<br>
+      掲載情報は各カード公式サイトにてご確認ください。情報更新日：2026年4月 / 運営：クレカ比較ナビ編集部
+    </p>
+    <div class="footer-links">
+      <a href="#">プライバシーポリシー</a>
+      <a href="#">広告掲載について</a>
+      <a href="#">運営者情報</a>
+      <a href="#">お問い合わせ</a>
+    </div>
+    <p class="footer-copy">&copy; 2026 クレカ比較ナビ All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script>
+var q1ans = '', q2ans = '';
+
+function selectQ1(btn, val) {
+  document.querySelectorAll('#q1 .ai-opt').forEach(function(b){ b.classList.remove('selected'); });
+  btn.classList.add('selected');
+  q1ans = val;
+  setTimeout(function(){
+    document.getElementById('q1').classList.remove('active');
+    document.getElementById('q2').classList.add('active');
+  }, 300);
+}
+
+function selectQ2(btn, val) {
+  document.querySelectorAll('#q2 .ai-opt').forEach(function(b){ b.classList.remove('selected'); });
+  btn.classList.add('selected');
+  q2ans = val;
+  setTimeout(function(){
+    document.getElementById('q2').classList.remove('active');
+    document.getElementById('q3').classList.add('active');
+  }, 300);
+}
+
+function showResult(btn, val) {
+  document.querySelectorAll('#q3 .ai-opt').forEach(function(b){ b.classList.remove('selected'); });
+  btn.classList.add('selected');
+  var card = '', reason = '';
+  if (q1ans === 'conv' && val === 'free') {
+    card = '三井住友カード（NL）';
+    reason = 'コンビニ・飲食店でタッチ決済をすると最大5%還元。年会費永年無料で日常使いに最適です。';
+  } else if (q1ans === 'ec') {
+    card = '楽天カード';
+    reason = 'ネット通販、特に楽天市場での還元率が高く、年会費無料で使いやすいカードです。';
+  } else if (q1ans === 'travel' || q2ans === 'benefit') {
+    card = 'アメックス・グリーン';
+    reason = '空港ラウンジや充実した旅行保険が付帯。旅行・出張が多い方に特におすすめです。';
+  } else if (q2ans === 'point' && val === 'free') {
+    card = 'JCBカードW';
+    reason = '年会費無料で通常還元率1%（一般JCBの2倍）。スタバ・Amazonでさらに高還元になります。';
+  } else if (val === 'any') {
+    card = 'アメックス・グリーン';
+    reason = '月1,100円の年会費でラウンジ・旅行保険・グルメ特典など充実した特典が使い放題です。';
+  } else {
+    card = '三井住友カード（NL）';
+    reason = '幅広いシーンで使いやすく、年会費無料。初めての1枚としても安心のスタンダードカードです。';
+  }
+  setTimeout(function(){
+    document.getElementById('q3').classList.remove('active');
+    document.getElementById('result-card').textContent = card;
+    document.getElementById('result-reason').textContent = reason;
+    document.getElementById('ai-result').classList.add('show');
+  }, 300);
+}
+
+function setFilter(btn) {
+  document.querySelectorAll('.fbtn').forEach(function(b){ b.classList.remove('active'); });
+  btn.classList.add('active');
+}
+</script>
+
+</body>
+</html>
